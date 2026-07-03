@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gleisnost Reisebüro GmbH — Bahnreisen aus Freiburg seit über 30 Jahren</title>
+<meta name="description" content="Gleisnost Reisebüro GmbH aus Freiburg — Ihre Bahnreise-Spezialisten seit über 30 Jahren. Reisevermittlung, Zugreisen und persönliche Reiseberatung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Gleisnost Reisebüro GmbH",
+  "description": "Alteingesessenes Freiburger Reisebüro mit über 30 Jahren Erfahrung und Schwerpunkt auf Bahn- und Zugreisen.",
+  "url": "https://www.gleisnost.de/",
+  "image": "https://www.gleisnost.de/test2/wp-content/uploads/2019/03/logo_png-test.png",
+  "telephone": "+49 761 000000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Musterstraße 00",
+    "addressLocality": "Freiburg im Breisgau",
+    "postalCode": "79098",
+    "addressCountry": "DE"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "10:00",
+      "closes": "13:00"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --petrol:#00998a;
+    --petrol-deep:#0c3f3a;
+    --sand:#e4c9a8;
+    --terracotta:#c17a52;
+    --offwhite:#f6f3ee;
+    --ink:#1e2b28;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',Arial,sans-serif;
+    color:var(--ink);
+    background:var(--offwhite);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Cabinet Grotesk','Inter',Arial,sans-serif;line-height:1.1;font-weight:700;letter-spacing:-0.01em;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+  section{padding:88px 0;}
+  .eyebrow{
+    font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--petrol);font-weight:600;margin-bottom:18px;
+  }
+
+  /* NAV */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,243,238,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(12,63,58,.08);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1120px;margin:0 auto;}
+  .brand{font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:1.15rem;color:var(--petrol-deep);letter-spacing:-.02em;}
+  .brand span{color:var(--petrol);}
+  .nav-links{display:none;gap:32px;font-size:.92rem;}
+  .nav-links a{color:var(--petrol-deep);opacity:.8;transition:opacity .2s;}
+  .nav-links a:hover{opacity:1;}
+  .nav-cta{
+    background:var(--petrol);color:#fff;padding:10px 20px;border-radius:100px;
+    font-size:.88rem;font-weight:500;transition:background .2s;
+  }
+  .nav-cta:hover{background:var(--petrol-deep);}
+  @media(min-width:860px){.nav-links{display:flex;}}
+
+  /* HERO */
+  .hero{
+    position:relative;
+    padding:120px 0 100px;
+    background:
+      linear-gradient(180deg, rgba(12,63,58,.72), rgba(12,63,58,.55)),
+      linear-gradient(120deg,#0c3f3a,#00998a 130%);
+    color:var(--offwhite);
+    overflow:hidden;
+  }
+  .hero .wrap{position:relative;z-index:2;}
+  .hero .eyebrow{color:var(--sand);}
+  .hero h1{font-size:clamp(2.4rem,7vw,4.4rem);max-width:14ch;font-weight:800;}
+  .hero p.lead{margin-top:24px;max-width:52ch;font-size:1.12rem;font-weight:300;opacity:.94;}
+  .hero-actions{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px;}
+  .btn-primary{
+    background:var(--terracotta);color:#fff;padding:15px 30px;border-radius:100px;
+    font-weight:500;transition:transform .2s,background .2s;
+  }
+  .btn-primary:hover{transform:translateY(-2px);background:#a9663f;}
+  .btn-ghost{
+    border:1px solid rgba(228,201,168,.6);color:var(--sand);padding:15px 30px;border-radius:100px;font-weight:500;
+  }
+  .hero-badges{margin-top:52px;display:flex;flex-wrap:wrap;gap:34px;font-size:.9rem;}
+  .hero-badges div span{display:block;font-family:'Cabinet Grotesk',sans-serif;font-size:1.8rem;font-weight:800;color:var(--sand);}
+  .rail-line{
+    position:absolute;left:0;right:0;bottom:0;height:2px;z-index:2;
+    background:repeating-linear-gradient(90deg,var(--sand) 0 22px,transparent 22px 40px);
+    opacity:.5;
+  }
+
+  /* ABOUT */
+  .about-grid{display:grid;gap:48px;align-items:center;}
+  @media(min-width:820px){.about-grid{grid-template-columns:1.1fr 1fr;}}
+  .about h2{font-size:clamp(1.9rem,4vw,2.8rem);}
+  .about p{margin-top:20px;color:#3a4744;}
+  .about-visual{
+    aspect-ratio:4/5;border-radius:18px;
+    background:linear-gradient(160deg,var(--sand),var(--terracotta));
+    position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(12,63,58,.4);
+  }
+  .about-visual::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:34%;
+    background:repeating-linear-gradient(90deg,rgba(12,63,58,.28) 0 6px,transparent 6px 22px);
+  }
+  .about-visual .plate{
+    position:absolute;top:22px;left:22px;background:rgba(12,63,58,.85);color:var(--sand);
+    padding:8px 16px;border-radius:100px;font-size:.8rem;letter-spacing:.06em;
+  }
+
+  /* SERVICES */
+  .services{background:#fff;}
+  .services-head{max-width:60ch;margin-bottom:56px;}
+  .services-head h2{font-size:clamp(1.9rem,4vw,2.8rem);}
+  .cards{display:grid;gap:24px;}
+  @media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr);}}
+  .card{
+    border:1px solid rgba(12,63,58,.12);border-radius:16px;padding:34px 30px;
+    background:var(--offwhite);transition:transform .3s,box-shadow .3s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -28px rgba(12,63,58,.4);}
+  .card .num{font-family:'Cabinet Grotesk',sans-serif;color:var(--terracotta);font-weight:800;font-size:1rem;}
+  .card h3{margin:14px 0 12px;font-size:1.35rem;color:var(--petrol-deep);}
+  .card p{color:#4a5754;font-size:.98rem;}
+
+  /* INSPIRATION */
+  .inspo h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:44px;max-width:20ch;}
+  .inspo-grid{display:grid;gap:20px;}
+  @media(min-width:720px){.inspo-grid{grid-template-columns:repeat(3,1fr);}}
+  .trip{
+    position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;
+    color:#fff;display:flex;align-items:flex-end;padding:26px;
+  }
+  .trip::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(12,63,58,.85));z-index:1;}
+  .trip>*{position:relative;z-index:2;}
+  .trip1{background:linear-gradient(160deg,#00998a,#0c3f3a);}
+  .trip2{background:linear-gradient(160deg,#c17a52,#0c3f3a);}
+  .trip3{background:linear-gradient(160deg,#e4c9a8,#00998a);}
+  .trip small{display:block;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;opacity:.85;margin-bottom:6px;color:var(--sand);}
+  .trip h3{font-size:1.4rem;}
+
+  /* WHY */
+  .why{background:var(--petrol-deep);color:var(--offwhite);}
+  .why h2{font-size:clamp(1.9rem,4vw,2.8rem);max-width:18ch;margin-bottom:48px;}
+  .why .eyebrow{color:var(--sand);}
+  .why-grid{display:grid;gap:34px;}
+  @media(min-width:720px){.why-grid{grid-template-columns:repeat(3,1fr);}}
+  .why-item{border-top:2px solid var(--terracotta);padding-top:22px;}
+  .why-item h3{font-size:1.25rem;color:var(--sand);margin-bottom:10px;}
+  .why-item p{opacity:.86;font-weight:300;font-size:.98rem;}
+
+  /* CONTACT */
+  .contact-grid{display:grid;gap:52px;}
+  @media(min-width:820px){.contact-grid{grid-template-columns:1fr 1fr;}}
+  .contact h2{font-size:clamp(1.9rem,4vw,2.8rem);}
+  .contact p.lead{margin-top:18px;max-width:44ch;color:#3a4744;}
+  .info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid rgba(12,63,58,.12);}
+  .info-row strong{min-width:130px;color:var(--petrol-deep);}
+  .info-row span{color:#4a5754;}
+  .placeholder{background:var(--sand);color:var(--petrol-deep);font-size:.72rem;padding:2px 8px;border-radius:4px;margin-left:6px;font-weight:600;letter-spacing:.04em;}
+  .contact-card{
+    background:#fff;border-radius:18px;padding:38px 34px;border:1px solid rgba(12,63,58,.12);
+    box-shadow:0 30px 60px -40px rgba(12,63,58,.5);
+  }
+  .contact-card h3{color:var(--petrol-deep);font-size:1.4rem;margin-bottom:8px;}
+  .field{margin-top:16px;}
+  .field label{display:block;font-size:.82rem;margin-bottom:6px;color:var(--petrol-deep);font-weight:500;}
+  .field input,.field textarea{
+    width:100%;padding:13px 15px;border:1px solid rgba(12,63,58,.2);border-radius:10px;
+    font-family:inherit;font-size:.95rem;background:var(--offwhite);
+  }
+  .field input:focus,.field textarea:focus{outline:2px solid var(--petrol);border-color:transparent;}
+  .contact-card button{
+    margin-top:22px;width:100%;background:var(--petrol);color:#fff;border:none;
+    padding:15px;border-radius:100px;font-size:1rem;font-weight:500;cursor:pointer;transition:background .2s;
+    font-family:inherit;
+  }
+  .contact-card button:hover{background:var(--petrol-deep);}
+
+  /* IMPRINT */
+  .imprint{background:#fff;padding:56px 0;font-size:.86rem;color:#5a6764;}
+  .imprint h2{font-size:1.3rem;color:var(--petrol-deep);margin-bottom:16px;}
+  .imprint p{margin-bottom:6px;}
+
+  /* FOOTER */
+  footer.site{background:var(--petrol-deep);color:var(--offwhite);padding:60px 0 40px;}
+  .footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;margin-bottom:40px;}
+  .footer-top .brand{color:#fff;}
+  .footer-top .brand span{color:var(--sand);}
+  .footer-top nav{display:flex;flex-wrap:wrap;gap:24px;font-size:.9rem;opacity:.85;}
+  .footer-line{border-top:1px solid rgba(228,201,168,.2);padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.82rem;opacity:.7;}
+
+  /* KD credit — Agenturfarben nur hier */
+  .kd-credit{
+    color:#c9a84c;
+    font-weight:500;
+  }
+  .kd-credit a{color:#c9a84c;text-decoration:underline;}
+
+  /* KD badge — Agenturfarben nur hier */
+  .kd-badge{
+    position:fixed;right:16px;bottom:16px;z-index:100;
+    display:flex;align-items:center;gap:8px;
+    background:#0f1628;
+    color:#c9a84c;
+    border:1px solid #c9a84c;
+    padding:9px 15px;border-radius:100px;font-size:.76rem;font-weight:600;
+    letter-spacing:.03em;text-decoration:none;
+    box-shadow:0 8px 24px -8px rgba(0,0,0,.5);
+    transition:transform .2s;
+  }
+  .kd-badge:hover{transform:translateY(-2px);}
+  .kd-badge .dot{width:8px;height:8px;border-radius:50%;background:#c9a84c;}
+
+  /* anim */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease;}
+  .reveal.in{opacity:1;transform:none;}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">Gleis<span>nost</span></a>
+    <nav class="nav-links">
+      <a href="#ueber">Über uns</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#inspiration">Inspiration</a>
+      <a href="#warum">Warum wir</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="#kontakt" class="nav-cta">Beratung anfragen</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Reisebüro · Freiburg im Breisgau</p>
+    <h1>Mit der Bahn in die Welt — seit über 30 Jahren.</h1>
+    <p class="lead">Wir sind Ihre Bahnreise-Spezialisten aus Freiburg. Von der ruhigen Panoramafahrt durch die Alpen bis zur großen Route quer durch Europa: Wir planen Ihre Reise persönlich, mit Ruhe und mit echtem Wissen über die Schiene.</p>
+    <div class="hero-actions">
+      <a href="#kontakt" class="btn-primary">Reise besprechen</a>
+      <a href="#leistungen" class="btn-ghost">Unsere Leistungen</a>
+    </div>
+    <div class="hero-badges">
+      <div><span>30+</span>Jahre Erfahrung</div>
+      <div><span>Bahn</span>unser Herzstück</div>
+      <div><span>Freiburg</span>fest verwurzelt</div>
+    </div>
+  </div>
+  <div class="rail-line"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="ueber">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="eyebrow">Über uns</p>
+      <h2>Ein Freiburger Reisebüro mit einer Vorliebe für Gleise.</h2>
+      <p>Seit über drei Jahrzehnten begleiten wir Menschen aus Freiburg und dem Kaiserstuhl auf ihren Reisen. Was uns von Anfang an ausgezeichnet hat: die Liebe zur Bahn. Für uns ist der Weg zum Ziel ein Teil des Urlaubs — und kein reines Mittel, um von A nach B zu kommen.</p>
+      <p>Bei uns finden Sie keine anonyme Buchungsmaschine, sondern Menschen, die zuhören, mitdenken und Ihre Reise so planen, dass sie zu Ihnen passt. Vom ersten Gespräch bis zur Rückkehr.</p>
+    </div>
+    <div class="about-visual reveal">
+      <span class="plate">Panoramastrecken Europas</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="leistungen">
+  <div class="wrap">
+    <div class="services-head reveal">
+      <p class="eyebrow">Leistungen</p>
+      <h2>Was wir für Sie tun.</h2>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="num">01</div>
+        <h3>Reisevermittlung</h3>
+        <p>Von der Städtereise bis zur großen Rundreise: Wir finden das passende Angebot und übernehmen die gesamte Organisation für Sie — sorgfältig und verlässlich.</p>
+      </div>
+      <div class="card reveal">
+        <div class="num">02</div>
+        <h3>Bahn- &amp; Zugreisen</h3>
+        <p>Unser Herzstück. Wir kennen die schönsten Strecken, die richtigen Verbindungen und die kleinen Kniffe, die eine Bahnreise entspannt und besonders machen.</p>
+      </div>
+      <div class="card reveal">
+        <div class="num">03</div>
+        <h3>Reiseberatung</h3>
+        <p>Persönlich, in Ruhe und auf Augenhöhe. Erzählen Sie uns von Ihrem Reisewunsch — wir kümmern uns um die Details und beantworten alle Ihre Fragen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSPIRATION -->
+<section class="inspo" id="inspiration">
+  <div class="wrap">
+    <p class="eyebrow reveal">Reise-Inspiration</p>
+    <h2 class="reveal">Fernweh? Wir haben da ein paar Ideen für Sie.</h2>
+    <div class="inspo-grid">
+      <div class="trip trip1 reveal">
+        <div>
+          <small>Panorama · Schweiz</small>
+          <h3>Durch die Alpen auf Schienen</h3>
+        </div>
+      </div>
+      <div class="trip trip2 reveal">
+        <div>
+          <small>Küste · Italien &amp; Süden</small>
+          <h3>Ans Mittelmeer mit dem Zug</h3>
+        </div>
+      </div>
+      <div class="trip trip3 reveal">
+        <div>
+          <small>Metropolen · Europa</small>
+          <h3>Städte-Trips, entspannt gereist</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="warum">
+  <div class="wrap">
+    <p class="eyebrow reveal">Warum Gleisnost</p>
+    <h2 class="reveal">Erfahrung, die man spürt — und Beratung, die man merkt.</h2>
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <h3>30 Jahre Erfahrung</h3>
+        <p>Über drei Jahrzehnte im Reisegeschäft bedeuten: Wir kennen die Anbieter, die Strecken und die Fallstricke. Sie profitieren von diesem Wissen bei jeder Reise.</p>
+      </div>
+      <div class="why-item reveal">
+        <h3>Bahn-Spezialisierung</h3>
+        <p>Wir sind nicht nur ein Reisebüro, das auch Bahntickets verkauft. Zugreisen sind unsere Leidenschaft — und das merken Sie an der Qualität der Beratung.</p>
+      </div>
+      <div class="why-item reveal">
+        <h3>Persönlich &amp; regional</h3>
+        <p>Ein festes Gesicht statt Callcenter. Wir sind in Freiburg zuhause, nehmen uns Zeit und bleiben auch nach der Buchung für Sie ansprechbar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow">Kontakt</p>
+      <h2>Lassen Sie uns über Ihre Reise sprechen.</h2>
+      <p class="lead">Am liebsten planen wir Ihre Reise im persönlichen Gespräch. Schreiben Sie uns oder kommen Sie in unserem Reisebüro in Freiburg vorbei — wir freuen uns auf Sie.</p>
+
+      <div class="info-row"><strong>Adresse</strong><span>Musterstraße 00, 79098 Freiburg <span class="placeholder">wird ergänzt</span></span></div>
+      <div class="info-row"><strong>Telefon</strong><span>+49 761 000000 <span class="placeholder">wird ergänzt</span></span></div>
+      <div class="info-row"><strong>E-Mail</strong><span>info@gleisnost.de <span class="placeholder">wird ergänzt</span></span></div>
+      <div class="info-row"><strong>Öffnungszeiten</strong><span>Mo–Fr 09–18 Uhr · Sa 10–13 Uhr <span class="placeholder">wird ergänzt</span></span></div>
+    </div>
+
+    <div class="contact-card reveal">
+      <h3>Beratungsanfrage</h3>
+      <p style="color:#5a6764;font-size:.92rem;">Erzählen Sie uns kurz von Ihrem Reisewunsch — wir melden uns bei Ihnen.</p>
+      <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Danke — wir melden uns!';">
+        <div class="field"><label>Ihr Name</label><input type="text" required></div>
+        <div class="field"><label>E-Mail oder Telefon</label><input type="text" required></div>
+        <div class="field"><label>Ihr Reisewunsch</label><textarea rows="4" placeholder="Wohin soll die Reise gehen?"></textarea></div>
+        <button type="submit">Anfrage senden</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- IMPRINT -->
+<section class="imprint" id="impressum">
+  <div class="wrap">
+    <h2>Impressum</h2>
+    <p><strong>Gleisnost Reisebüro GmbH</strong></p>
+    <p>Musterstraße 00, 79098 Freiburg im Breisgau <span class="placeholder">Adresse wird ergänzt</span></p>
+    <p>Telefon: +49 761 000000 · E-Mail: info@gleisnost.de <span class="placeholder">wird ergänzt</span></p>
+    <p>Vertreten durch die Geschäftsführung · Handelsregister und USt-IdNr. werden ergänzt.</p>
+    <p style="margin-top:14px;font-style:italic;">Diese Seite ist eine unverbindliche Design-Demonstration. Angaben mit Hinweis „wird ergänzt“ sind Platzhalter.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="#top" class="brand">Gleis<span>nost</span></a>
+      <nav>
+        <a href="#ueber">Über uns</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#inspiration">Inspiration</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="#impressum">Impressum</a>
+      </nav>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="year"></span> Gleisnost Reisebüro GmbH · Freiburg im Breisgau</span>
+      <span class="kd-credit">Demo erstellt von <a href="https://kaiserstuhl-digital.de" target="_blank" rel="noopener">Kaiserstuhl Digital</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="kd-badge" href="https://kaiserstuhl-digital.de" target="_blank" rel="noopener">
+  <span class="dot"></span> Demo · Kaiserstuhl Digital
+</a>
+
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const obs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}});
+  },{threshold:0.15});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{
+    el.style.transitionDelay=(i%3*0.08)+'s';
+    obs.observe(el);
+  });
+</script>
+</body>
+</html>
